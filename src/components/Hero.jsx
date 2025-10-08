@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import pcImage from '../assets/gaming.png';
+
 
 export default function PortfolioHero() {
   const canvasRef = useRef(null);
@@ -144,7 +144,7 @@ useEffect(() => {
 
         <div className="flex gap-4 justify-center flex-wrap">
           <a
-            href="#work"
+            href="#projects"
             className="px-8 py-4 bg-gradient-to-r from-purple-600 to-purple-800 rounded-full text-white font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all duration-300 hover:-translate-y-1"
           >
             View My Work
@@ -161,7 +161,7 @@ useEffect(() => {
       <div className="relative z-10 w-[500px] md:w-[600px] lg:w-[700px] h-[400px] md:h-[500px] lg:h-[600px]">
         <img
           ref={pcRef}
-          src={pcImage}
+          src={'https://res.cloudinary.com/levo127/image/upload/v1759243042/gaming_xwslac.png'}
           alt="PC"
           className="w-full h-full object-contain rounded-2xl shadow-2xl transition-transform duration-100"
         />

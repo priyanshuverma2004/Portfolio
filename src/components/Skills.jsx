@@ -43,10 +43,15 @@ export default function Skills() {
           return (
             <div
               key={i}
-              className="w-28 h-28 rounded-full bg-neutral-900/80 border border-white/20 shadow-lg flex items-center justify-center transform transition-transform hover:scale-125 hover:shadow-cyan-400/50 animate-spin-slow"
-              style={{ animationDuration: `${8 + i % 5}s` }} // different speed per bubble
+              className="relative w-28 h-28 rounded-full bg-neutral-900/80 border border-white/20 shadow-lg flex items-center justify-center hover:scale-125 hover:shadow-cyan-400/50 transition-transform"
+              style={{
+                animation: `spinY ${8 + (i % 5)}s linear infinite`,
+              }}
             >
-              <Icon className={`${skill.color} text-4xl`} />
+              {/* Icon stays fixed in 2D space */}
+              <div className="absolute inset-0 flex items-center justify-center">
+                <Icon className={`${skill.color} text-4xl`} />
+              </div>
             </div>
           );
         })}

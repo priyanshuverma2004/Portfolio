@@ -1,5 +1,5 @@
 import React from "react";
-import aboutGraphic from "../assets/avtar.png";
+import aboutGraphic from "../assets/avatar_clean.png";
 import { FaReact, FaNodeJs, FaJs, FaDatabase, FaGitAlt } from "react-icons/fa"; // Skill icons
 
 export default function About() {
@@ -23,11 +23,11 @@ export default function About() {
           About Me
         </h2>
         <p className="text-neutral-300 mb-4 leading-relaxed text-lg md:text-xl">
-          Hello! I’m <span className="font-semibold text-cyan-400">John Doe</span>, a passionate Full Stack Developer specializing in the{" "}
+          Hello! I’m <span className="font-semibold text-cyan-400">Priyanshu Verma</span>, a passionate Full Stack Developer specializing in the{" "}
           <span className="font-semibold text-purple-400">MERN stack</span>. I thrive on turning complex problems into elegant solutions and love creating web applications that are not only functional but also visually appealing.
         </p>
         <p className="text-neutral-300 mb-4 leading-relaxed text-lg md:text-xl">
-          Over the years, I’ve gained experience working on diverse projects—from e-commerce platforms to interactive dashboards—leveraging <span className="font-semibold text-cyan-400">React</span>, <span className="font-semibold text-purple-400">Node.js</span>, <span className="font-semibold text-green-400">MongoDB</span>, and <span className="font-semibold text-yellow-400">JavaScript</span> to build scalable, user-friendly applications.
+          Over the years, I’ve gained experience working on diverse projects—from e-commerce platforms to interactive Travelling website <span className="font-semibold text-cyan-400">React</span>, <span className="font-semibold text-purple-400">Node.js</span>, <span className="font-semibold text-green-400">MongoDB</span>, and <span className="font-semibold text-yellow-400">JavaScript</span> to build scalable, user-friendly applications.
         </p>
         <p className="text-neutral-300 leading-relaxed text-lg md:text-xl">
           I’m always eager to learn new technologies, explore creative solutions, and contribute to open-source communities. Let’s build something amazing together!
@@ -37,7 +37,7 @@ export default function About() {
       {/* Right Side: Graphic/Image with floating skill icons */}
       <div className="flex-1 flex justify-center md:justify-end relative animate-float-slower">
         <div className="relative w-80 h-80 md:w-96 md:h-96 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500/20 shadow-2xl flex items-center justify-center">
-          <img src={aboutGraphic} alt="About Graphic" className="w-72 h-72 object-contain rounded-full animate-float" />
+          <img src={aboutGraphic} alt="About Graphic" className="w-220 h-220 object-contain rounded-full animate-float" />
 
           {/* Skill Icons */}
           {skillIcons.map((skill, index) => (

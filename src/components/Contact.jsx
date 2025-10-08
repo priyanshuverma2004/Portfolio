@@ -13,15 +13,15 @@ export default function Contact() {
     {
       type: "LinkedIn",
       icon: FaLinkedin,
-      link: "https://linkedin.com/in/yourprofile",
-      value: "Your Profile",
+      link: "https://www.linkedin.com/in/priyanshu-verma-123895291/",
+      value: "Priyanshu verma",
       color: "hover:shadow-purple-400/50",
     },
     {
       type: "GitHub",
       icon: FaGithub,
-      link: "https://github.com/yourusername",
-      value: "verma",
+      link: "https://github.com/priyanshuverma2004",
+      value: "Priyanshu Verma",
       color: "hover:shadow-cyan-400/50",
     },
   ];
